@@ -1,0 +1,1 @@
+Have an idea and think it merits adding to the plugin? Join [this discord server](https://discord.gg/5g4tkge) or make a feature suggestion in the issues section!
